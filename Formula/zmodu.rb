@@ -1,7 +1,7 @@
 class Zmodu < Formula
   desc "Compile-time modular application framework and runtime for Zig (CLI)"
   homepage "https://github.com/chy3xyz/zmodu"
-  version "0.43.13"
+  version "0.43.15"
   license "MIT"
 
   livecheck do
@@ -12,22 +12,22 @@ class Zmodu < Formula
   on_macos do
     on_arm do
       url "https://github.com/chy3xyz/zmodu/releases/download/v#{version}/zmodu-#{version}-aarch64-macos.tar.gz"
-      sha256 "ba8a58715bb828153771c87b01d394aa52c7472ea59e0fce3bee7d02d732c5c5"
+      sha256 "d2a824d3296d5382df0d6b1144a1db11e745d107ecd62867d42ff7e7246df6b6"
     end
     on_intel do
       url "https://github.com/chy3xyz/zmodu/releases/download/v#{version}/zmodu-#{version}-x86_64-macos.tar.gz"
-      sha256 "fd0bd0835690deb498ed2c30fd5034dafb7be6c531dedcc1eb180a5c5df3f433"
+      sha256 "895f3b71614a62385f7e3194839436c9cdfdbacff419dee4c59138348698dde0"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/chy3xyz/zmodu/releases/download/v#{version}/zmodu-#{version}-aarch64-linux.tar.gz"
-      sha256 "7c31304301625ab804c95565a8bc155d117a477fa19bf6ddedc82b5915c8162e"
+      sha256 "a72748f5831680e1af7c8f3522edee714b821b64a6cfe074e159ef28f4a5eeb7"
     end
     on_intel do
       url "https://github.com/chy3xyz/zmodu/releases/download/v#{version}/zmodu-#{version}-x86_64-linux.tar.gz"
-      sha256 "4eab28ff882a5ec427ae0ef3b501e205dab0cea4dad154b3900025acae6e0a7e"
+      sha256 "6ba38c798511a0f87df99be37ea81fc26926688c243cedae89b8913fcb4f4cd3"
     end
   end
 
